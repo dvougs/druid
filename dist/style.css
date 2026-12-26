@@ -14,3 +14,6 @@ body{font-family:'EB Garamond',Georgia,serif;font-size:19px}h1,h2,.brand,strong{
 .codex .siel-closeup{width:min(300px,78%);margin:0 auto 28px}.codex .siel-closeup img{width:100%;aspect-ratio:1;object-fit:cover}.codex .siel-full{width:min(520px,100%);margin:32px auto}.codex .siel-full img{max-height:none;width:100%;height:auto}.codex .siel-story p{line-height:1.75}
 
 .sk.grandmother-icon{object-fit:cover;object-position:center 25%;mix-blend-mode:normal;mask-image:none;border-radius:50%}
+
+.sk.codex-sprite{background-size:400% 400%;background-repeat:no-repeat}.sk.codex-photo{background:none;object-fit:cover;mix-blend-mode:normal;mask-image:none;border-radius:50%}.sk.codex-scene{background-repeat:no-repeat;background-size:220% auto;mix-blend-mode:normal;mask-image:none;border-radius:50%}.sk.codex-gully{background-image:url(ch5-owlbear.webp);background-position:72% 48%}.sk.codex-naelith{background-image:url(ch5-hands.webp);background-position:79% 15%}
+.sk.codex-yew{background:none;object-fit:cover;mix-blend-mode:multiply;mask-image:radial-gradient(ellipse,#000 58%,transparent 74%)}
