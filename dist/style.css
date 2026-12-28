@@ -24,3 +24,5 @@ body{font-family:'EB Garamond',Georgia,serif;font-size:19px}h1,h2,.brand,strong{
 .sk.bryn-icon{object-position:42% 15%}.sk.codex-symbol{display:flex;align-items:center;justify-content:center;color:#5e4d35;font-size:34px;font-style:normal;border:1px solid #9a8060;border-radius:50%;background:#e8ddc5;mix-blend-mode:normal;mask-image:none}
 
 .codex-intro{font-size:20px;max-width:38em;color:#604c37}.codex-categories{display:flex;flex-wrap:wrap;gap:8px;margin:25px 0}.codex-categories button{border:1px solid #a68e69;background:#fff9e9;padding:10px 14px;min-height:44px;font-size:16px}.codex-categories button.on{background:#40513b;color:#fff4d9}.codex-categories span{color:#8e6942;margin-left:6px}.codex .grid{gap:28px 20px}.codex .grid a{padding:10px;border-bottom:1px solid #a88d69}.codex .grid a:focus-visible{outline:2px solid #704929}
+
+.codex .siel-full.siel-gallery{width:100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}.codex .siel-gallery .art img{width:100%;height:auto}.codex .siel-gallery .art{margin:0}@media(max-width:480px){.codex .siel-full.siel-gallery{gap:8px}}
