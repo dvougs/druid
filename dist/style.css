@@ -20,3 +20,5 @@ body{font-family:'EB Garamond',Georgia,serif;font-size:19px}h1,h2,.brand,strong{
 
 /* Comfortable illustrated reading */
 .prose{font-size:calc(21px + var(--reading-adjust,0px));line-height:1.8}.prose .art{display:block;margin:2.1em auto}.prose .art img{height:auto;max-height:none;object-fit:contain}.reader-tools{display:flex;align-items:center;justify-content:flex-end;gap:8px;margin:18px 0;color:#624a31;font-size:15px}.reader-tools button{min-width:44px;min-height:44px;border:1px solid #97774980;background:#fffbef70;font-size:18px}.reader-tools button:focus-visible{outline:2px solid #ad6d30;outline-offset:3px}@media(max-width:720px){.prose{font-size:calc(20px + var(--reading-adjust,0px));line-height:1.75}.prose .art{margin:1.7em auto}#atlas aside{width:min(300px,calc(100% - 88px))}}
+
+.sk.bryn-icon{object-position:42% 15%}.sk.codex-symbol{display:flex;align-items:center;justify-content:center;color:#5e4d35;font-size:34px;font-style:normal;border:1px solid #9a8060;border-radius:50%;background:#e8ddc5;mix-blend-mode:normal;mask-image:none}
