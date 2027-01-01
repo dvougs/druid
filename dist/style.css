@@ -61,3 +61,6 @@ body{font-family:'EB Garamond',Georgia,serif;font-size:19px}h1,h2,.brand,strong{
   .codex .codex-card-copy>span{line-height:1.35}
   .codex article{overflow-wrap:break-word}
 }
+
+
+.bridge-story{margin:3.5rem 0}.bridge-heading{text-align:center;border-block:1px solid var(--rule);padding:2rem .5rem;margin-bottom:2.5rem}.bridge-heading h2{margin:.5rem 0}.bridge-heading p{font-style:italic;color:#705b40;margin:.5rem 0}.bridge-section{margin:3rem 0 0;padding-top:1.75rem}.bridge-section h3{font-size:clamp(23px,3vw,30px);line-height:1.25;font-weight:400;color:#5a402a;margin:0 0 1.15rem}.bridge-section .supper-inline-art img{height:auto;max-height:none;object-fit:contain}.bridge-section p{overflow-wrap:break-word}@media(max-width:720px){.bridge-heading{padding:1.6rem .5rem}.bridge-section{margin-top:2.25rem}.bridge-section h3{font-size:24px}}
