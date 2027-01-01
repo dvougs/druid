@@ -138,6 +138,6 @@ const supperSections = [
 `At the bottom someone waited. The bear was older and greater than he remembered, and she did not rise. He had worn her form a hundred times and never considered that she might be looking back. She lowered her great head until her brow rested against his. Upon it lay a thin white crescent, cold as frost. For a moment he could not tell which of them was breathing.`,
 `Others stood behind her among the dark trees, great shapes he had never yet worn. They did not approach. They made room.`,
 `When he opened his eyes, the snow had stopped. Moonlight crossed the cell floor and climbed his knees to his face. His strength had returned, and his arms felt heavier than before. He could hear Harl snoring at the table, his slow heartbeat beneath it, and the horses two walls away. A mouse slept in his lap. She must have walked straight across the cell to find him.`,
-`Before dawn on 11 Uktar, Aerendil rose from his trance changed: a druid of the sixth circle of his journey, rested and whole.`
+`Before dawn on 11 Uktar, Aerendil rose from his trance changed: stronger, rested and whole.`
 ]}
 ];
