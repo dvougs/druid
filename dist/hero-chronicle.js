@@ -3,7 +3,7 @@ const heroMilestones=[
  ['IV','A warning in the wood','He confronted the timber crew, gave Varrith’s staff and cut cord to Orrin, and set out for the holt with his uncle and Siel.'],
  ['V','The Warden','Ysolde revealed Naelith’s fate. Aerendil returned to the circle, held the root-door with its help, and became Warden of the Sunken Grove.'],
  ['VI','The southern root','At Thundertree he helped destroy the Weeping Ash and its root heart, found Twinbough, and later persuaded Vane to hear his evidence. He and his companions cleansed the timber camp spring.'],
- ['VII','The Yellow Door','The road led to Fenwick, Nevra and Neverwinter. Aerendil confronted Saressa, answered for Nevra at the hearing, and secured a limited agreement over the cutting. The party rode north on 11 Uktar.']
+ ['VII','The Road to the Yellow Door','The road led to Fenwick, Nevra and Neverwinter. Aerendil confronted Saressa, answered for Nevra at the hearing, and secured a limited agreement over the cutting. The party rode north on 11 Uktar.']
 ];
 const heroBonds=[
  ['siel-hollowroot','Siel','Cousin, fellow druid and beloved companion; the promise she asked of him brought him back to the circle.'],
