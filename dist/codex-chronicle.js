@@ -9,7 +9,7 @@ function storyReferences(id){let refs=codexStoryLinks[id]||[];if(!refs.length)re
 function codexProfile(id){
  const redirect={'ostric-hale':'ostric','timber-crew':'neverwinter-timber-crew','burrow-voice':'fenwick-harpell','old-mother-brindle':'hamund-farm','della':'hamund-family','hamund':'hamund-family','hamund-children':'hamund-family'};id=redirect[id]||id;
  const e=codex.find(x=>x.id===id);if(!e)return field();
- const portraits={'siel-hollowroot':['siel-face','Siel Hollowroot'],'nevra-sathe':['nevra-portrait','Nevra Sathe'],'bryn-ashgrove':['ch6-bryn','Bryn Ashgrove'],'grandmother':['grandmother','Ysolde at the holt']};
+ const portraits={'siel-hollowroot':['siel-face','Siel Hollowroot'],'nevra-sathe':['nevra-portrait','Nevra Sathe'],'bryn-ashgrove':['codex-bryn','Bryn Ashgrove'],'fenwick-harpell':['codex-fenwick','Fenwick Harpell'],'orrin-hollowroot':['codex-orrin','Orrin Hollowroot'],'grandmother':['grandmother','Ysolde at the holt']};
  let art=portraits[id]?'<div class="codex-profile-portrait">'+pic(...portraits[id])+'</div>':ink(e);
  let sentences=e.summary.match(/[^.!?]+[.!?]+(?:[”’"']+)?(?:\s+|$)|[^.!?]+$/g)||[e.summary],paragraphs=[];
  for(let i=0;i<sentences.length;i+=3)paragraphs.push(sentences.slice(i,i+3).join('').trim());
